@@ -1,35 +1,35 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const username = process.env.GITHUB_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "sajjad-dehghan";
+const username = process.env.GITHUB_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "Muhammad1831";
 const outputDir = process.env.OUTPUT_DIR || "dist";
 
 const themes = [
   {
     file: "github-activity-snake.svg",
     mode: "light",
-    background: "#F5F2FA",
+    background: "#FAFAFA",
     panel: "#FFFFFF",
-    border: "#DADDDB",
-    text: "#0C0C0C",
-    muted: "#5D6163",
-    track: "#EEF2F0",
-    trackBorder: "#C5CCC8",
-    progressStart: "#794DC0",
-    progressEnd: "#AE8AF8",
+    border: "#E4E4E7",
+    text: "#09090B",
+    muted: "#52525B",
+    track: "#F4F4F5",
+    trackBorder: "#E4E4E7",
+    progressStart: "#0284C7",
+    progressEnd: "#0EA5E9",
   },
   {
     file: "github-activity-snake-dark.svg",
     mode: "dark",
-    background: "#0C0C0C",
-    panel: "#101010",
-    border: "#343437",
-    text: "#D7E2EA",
-    muted: "#A2A3AC",
-    track: "#18151D",
-    trackBorder: "#343437",
-    progressStart: "#9170C9",
-    progressEnd: "#AE8AF8",
+    background: "#0D1117",
+    panel: "#161B22",
+    border: "#30363D",
+    text: "#F0F6FC",
+    muted: "#8B949E",
+    track: "#0D1117",
+    trackBorder: "#30363D",
+    progressStart: "#0284C7",
+    progressEnd: "#38BDF8",
   },
 ];
 

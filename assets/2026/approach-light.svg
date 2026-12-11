@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="How I work: 01 Understand the Flow, 02 Architect Cleanly, 03 Ship Tested Slices, 04 Measure and Iterate">
+  <rect width="1200" height="190" rx="16" fill="#FAFAFA"/>
+  
+  <g transform="translate(30, 22)">
+    <rect width="273" height="146" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="20" y1="0.8" x2="68" y2="0.8" stroke="#0EA5E9" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#0284C7">01</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#09090B">Understand the Flow</text>
+    <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">Map user journeys, edge states,</text>
+    <text x="20" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">and localization details first.</text>
+  </g>
+  <g transform="translate(319, 22)">
+    <rect width="273" height="146" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="20" y1="0.8" x2="68" y2="0.8" stroke="#0EA5E9" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#0284C7">02</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#09090B">Architect Cleanly</text>
+    <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">Isolate domain, data, and UI</text>
+    <text x="20" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">with Riverpod, Bloc &amp; Freezed.</text>
+  </g>
+  <g transform="translate(608, 22)">
+    <rect width="273" height="146" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="20" y1="0.8" x2="68" y2="0.8" stroke="#0EA5E9" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#0284C7">03</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#09090B">Ship Tested Slices</text>
+    <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">Deliver thin vertical slices</text>
+    <text x="20" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">with unit, widget &amp; lint gates.</text>
+  </g>
+  <g transform="translate(897, 22)">
+    <rect width="273" height="146" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="20" y1="0.8" x2="68" y2="0.8" stroke="#0EA5E9" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#0284C7">04</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#09090B">Measure &amp; Iterate</text>
+    <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">Publish to stores, watch real</text>
+    <text x="20" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#52525B">sessions, and refine UX.</text>
+  </g>
+</svg>
