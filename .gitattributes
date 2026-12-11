@@ -1,2 +1,3 @@
-# Keep helper scripts out of repository language stats
+* text=auto eol=lf
+scripts/* linguist-vendored
 scripts/** linguist-vendored
