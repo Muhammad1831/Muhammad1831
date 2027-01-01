@@ -15,7 +15,7 @@
 
 I'm **Muhammad Saleh**, a **Flutter Developer and Mobile Lead** with 3+ years of experience taking cross-platform mobile products from architecture and design handoff to public app-store releases.
 
-**Right now:** I lead mobile engineering for [**Iswatchi**](https://github.com/Muhammad1831/iswatchi) and [**Iswashow**](https://github.com/Muhammad1831/iswashow)—a published two-app video-advertising and viewer-rewards platform on Myket and Café Bazaar—while building [**Ganje**](https://github.com/Muhammad1831/Ganje), an open Clean-Architecture Flutter 3.44 reference.
+**Right now:** I lead mobile engineering for [**Iswatchi**](https://github.com/Muhammad1831/iswatchi) and [**Iswashow**](https://github.com/Muhammad1831/iswashow)—a published two-app video-advertising and viewer-rewards platform on Myket and Café Bazaar—while maintaining [**Q-Market**](https://github.com/Muhammad1831/Q-Market) and creating AI developer content at **Qubit**.
 
 **Clean boundaries under the hood. Native-feeling screens in the user's hand.**
 
@@ -52,10 +52,10 @@ Every card below uses **actual captures from the running applications**—never 
       <sub><code>Flutter</code> · <code>Provider</code> · <code>GoRouter</code> · <code>GetIt</code> · <a href="https://github.com/Muhammad1831/Dariwall">Source</a> · <a href="https://sajjad-dehghan.ir/projects/dariwall">Showroom</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Muhammad1831/Ganje"><img src="./assets/2026/previews/ganje.jpg" width="100%" alt="Ganje — real Flutter renders: English light shell and dark mode bilingual settings slice" /></a><br />
-      <b><a href="https://github.com/Muhammad1831/Ganje">Ganje — Clean Architecture Foundation ↗</a></b><br />
-      <sub><b>Active Personal Project</b> · Strict 4-layer Flutter 3.44 reference with Riverpod code generation, runtime EN/FA localization, and mirrored unit/widget tests.</sub><br />
-      <sub><code>Flutter 3.44</code> · <code>Riverpod Codegen</code> · <code>TDD</code> · <a href="https://github.com/Muhammad1831/Ganje">Source</a></sub>
+      <a href="https://github.com/Muhammad1831/Q-Market"><img src="./assets/2026/previews/q-market.jpg" width="100%" alt="Q-Market — real Telegram captures: storefront main menu, in-Telegram admin console, and discount codes" /></a><br />
+      <b><a href="https://github.com/Muhammad1831/Q-Market">Q-Market — Telegram E-Commerce Bot ↗</a></b><br />
+      <sub><b>Creator &amp; Maintainer</b> · Production async Python bot for AI subscriptions with dual-balance wallets, live FX sync, renewal reminders, and <code>/admin</code> console.</sub><br />
+      <sub><code>Python</code> · <code>aiogram 3</code> · <code>SQLAlchemy</code> · <code>pytest</code> · <a href="https://github.com/Muhammad1831/Q-Market">Source</a> · <a href="https://t.me/Qubit_Market_Bot">Live Bot</a></sub>
     </td>
   </tr>
   <tr>
@@ -75,10 +75,9 @@ Every card below uses **actual captures from the running applications**—never 
 </table>
 
 <details>
-<summary><b>More engineering — backend automation, Flutter learning series &amp; C/C++ foundations</b></summary>
+<summary><b>More engineering — Flutter learning series &amp; C/C++ foundations</b></summary>
 <br />
 
-- **Backend &amp; commerce automation:** [**Q-Market**](https://github.com/Muhammad1831/Q-Market) — Async Python (`aiogram 3` + `SQLite` + `pytest`) Telegram subscription storefront and dual-balance wallet bot with live FX rate sync, T-3d/T-1d renewal reminders, referral anti-abuse logic, and in-Telegram `/admin` console ([`@Qubit_Market_Bot`](https://t.me/Qubit_Market_Bot)).
 - **Flutter practice series:** [**WeatherApp**](https://github.com/Muhammad1831/WeatherApp) (Clean Architecture + `Bloc` + `GetIt` OpenWeather forecast client) · [**TechBlog**](https://github.com/Muhammad1831/TechBlog) (editorial CMS &amp; podcast UI with `GetX` bindings and HTML rendering) · [**Pitza Mitza**](https://github.com/Muhammad1831/pitza-mitza) (7-screen fast-food ordering flow with `flutter_gen` codegen) · [**Safar**](https://github.com/Muhammad1831/Safar) (early layout &amp; typography destination study).
 - **C / C++ foundations:** [**Four in a Row**](https://github.com/Muhammad1831/4-in-row) (8×8 Connect Four engine in C with bit-packed binary save/replay, co-authored with Sajjad Dehghan · [Play in browser ↗](https://sajjad-dehghan.ir/projects/four-in-a-row)) · [**Snake**](https://github.com/Muhammad1831/Snake_Game) (object-oriented C++ 75×15 console game with toroidal arena wrapping).
 
